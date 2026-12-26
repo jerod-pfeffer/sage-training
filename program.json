@@ -1131,6 +1131,656 @@
           ]
         }
       }
+    },
+    {
+      "id": "sage-2026-b3",
+      "name": "4-Week Build + Send Block",
+      "tag": "Block 3 · lifts + TB2 sends",
+      "start": "2026-12-28",
+      "weeks": [
+        {
+          "n": 1,
+          "label": "Back in",
+          "focus": "Restart every lift at the last weight that felt controlled, with no jumps this week. On the board: position holds and short links on V0s, to find out where things stand after the holidays."
+        },
+        {
+          "n": 2,
+          "label": "Build reps",
+          "focus": "Same weights, more reps. On the board: link 3 to 4 moves at a time, and rehearse Doom Scroll's hardest moves one by one."
+        },
+        {
+          "n": 3,
+          "label": "Build load",
+          "focus": "One step heavier wherever every week 2 rep was controlled. On the board: climb V0s in overlapping halves, and Doom Scroll in sections."
+        },
+        {
+          "n": 4,
+          "label": "Send",
+          "focus": "Hold week 3 weights and make them look easy. On the board: full tries on V0s and Doom Scroll, then one friendly V1. Retest the baselines at the end of the week."
+        }
+      ],
+      "intro": "Block 3 keeps the plan from Block 2: the same three lifts on Monday, Wednesday and Friday, and two short Tension Board days on Tuesday and Saturday. The exercises stay familiar so the progress shows up in the weights, reps and moves. Week 1 is a real restart after the holidays, week 2 adds reps, week 3 adds weight, and week 4 holds that weight while the board turns to sending. The target is still Doom Scroll and the friendlier V0s, with a first proper look at a V1.",
+      "rules": [
+        "Every lift set ends with 2 to 3 reps in the tank. Alternate the pair in each superset, 45 to 60 seconds between efforts, three rounds.",
+        "Write the bell or bar weight in the session's Notes box. That is how week 3 knows what \"heavier\" means, and how the next block gets set.",
+        "Short week? Do the lifts in order, A, B, then C, and add a board day if there is room. Two good days count as a good week. Missed days are not made up by stacking hard days.",
+        "If a week gets missed entirely, repeat the last week completed instead of jumping ahead.",
+        "Go up one bell size, or 5 to 10 lb on the bar, only after every rep last week was controlled.",
+        "Board days are skill practice at the board's gentlest angle. Rest 1 to 2 minutes on the mat between efforts, and stop when the hips start sagging off the wall.",
+        "Open-hand grips, no hard crimping. Sharp finger or inner-elbow pain ends the board day.",
+        "Sharp pain, especially in the low back, ends that movement for the day. Soreness that changes how you walk means the next session runs lighter."
+      ],
+      "recovery": [
+        "Protein at every meal, with emphasis on the meal after training.",
+        "Sleep 7.5 hours or more.",
+        "Expect some finger-skin tenderness from the board. File sharp edges, stop before the skin tears, and let it thicken.",
+        "The stretch and foam-roll session is there after any session or on a rest day.",
+        "Thursday and Sunday are real rest days. Walks, yes; extra board laps, no."
+      ],
+      "tests": [
+        "Doom Scroll: how far along it you can get (positions held, moves linked, or sections climbed)",
+        "V0s: how many you can climb in full",
+        "Dead hang: longest single hang, in seconds",
+        "Goblet squat: bell weight that feels controlled for 8 reps",
+        "Side plank: seconds per side"
+      ],
+      "week": [
+        "day_a",
+        "tb2",
+        "day_b",
+        "rest",
+        "day_c",
+        "tb2",
+        "rest"
+      ],
+      "dayTypes": {
+        "day_a": {
+          "label": "Hinge + Pull",
+          "kind": "lift",
+          "sessions": [
+            "warmup",
+            "lifta",
+            "cooldown"
+          ]
+        },
+        "day_b": {
+          "label": "Squat + Press",
+          "kind": "lift",
+          "sessions": [
+            "warmup",
+            "liftb",
+            "cooldown"
+          ]
+        },
+        "day_c": {
+          "label": "Hinge + Push + Core",
+          "kind": "lift",
+          "sessions": [
+            "warmup",
+            "liftc",
+            "cooldown"
+          ]
+        },
+        "tb2": {
+          "label": "TB2 Links + Sends",
+          "kind": "climb",
+          "sessions": [
+            "tb2"
+          ]
+        },
+        "rest": {
+          "label": "Rest",
+          "kind": "rest",
+          "sessions": [
+            "off",
+            "roll"
+          ],
+          "note": "Easy movement is welcome; hard effort is not."
+        }
+      },
+      "sessions": {
+        "warmup": {
+          "title": "Warm-up",
+          "subtitle": "Lift days · before the main work",
+          "kind": "mobility",
+          "duration": "8 min",
+          "blocks": [
+            {
+              "title": "Opener",
+              "items": [
+                {
+                  "name": "Easy row",
+                  "detail": "4 min at a fully conversational effort.",
+                  "video": "https://www.youtube.com/watch?v=4zWu1yuJ0_g"
+                }
+              ]
+            },
+            {
+              "title": "Pair 1 · 2 rounds",
+              "items": [
+                {
+                  "name": "Bodyweight squat",
+                  "sets": "×10",
+                  "detail": "Slow down, quick up, chest tall.",
+                  "video": "https://www.youtube.com/watch?v=ZLJBfYF_oO0"
+                },
+                {
+                  "name": "Band pull-apart",
+                  "sets": "×10",
+                  "detail": "Arms straight, squeeze the shoulder blades, band to the chest.",
+                  "video": "https://www.youtube.com/watch?v=Xg58d9lDWME"
+                }
+              ]
+            },
+            {
+              "title": "Pair 2 · 2 rounds",
+              "items": [
+                {
+                  "name": "Unloaded hip hinge",
+                  "sets": "×8",
+                  "detail": "Push the hips back to a hamstring stretch, flat back throughout.",
+                  "video": "https://www.youtube.com/watch?v=2TDgzIpR96Y"
+                },
+                {
+                  "name": "Leg swings + arm circles",
+                  "sets": "×8 each",
+                  "detail": "Front-to-back leg swings per leg, big slow arm circles both directions.",
+                  "video": "https://www.youtube.com/watch?v=korxBhGzzJE"
+                }
+              ]
+            }
+          ]
+        },
+        "tb2": {
+          "title": "TB2 links + sends",
+          "subtitle": "Skill day · gentlest angle · stop while fresh",
+          "kind": "climb",
+          "duration": "25–30 min",
+          "blocks": [
+            {
+              "title": "Warm-up",
+              "items": [
+                {
+                  "name": "Easy row or jumping jacks",
+                  "sets": "3 min",
+                  "detail": "Just enough to feel warm."
+                },
+                {
+                  "name": "Wrist and finger circuit",
+                  "sets": "2 rounds",
+                  "detail": "10 wrist circles each way, 10 slow finger curls open and closed, 10 band pull-aparts.",
+                  "video": "https://www.youtube.com/watch?v=JmScEQxVazM"
+                },
+                {
+                  "name": "Pull-ons",
+                  "sets": "×5",
+                  "detail": "Grab two big holds low on the board, feet on, pull the hips to the wall and off again. Priming, not holding.",
+                  "video": "https://www.youtube.com/watch?v=075EYBxcBtA"
+                }
+              ]
+            },
+            {
+              "title": "Main work",
+              "items": [
+                {
+                  "name": "Position holds + short links",
+                  "weeks": [
+                    1
+                  ],
+                  "detail": "On V0s: pull on, bring the hips to the wall, find stillness, step down. Then link 2 to 3 moves the same way. If every link already feels easy, use week 2's plan.",
+                  "byWeek": {
+                    "1": "5–7 s per position, 1 pass through 3 V0s · then 2 links of 2–3 moves on each."
+                  },
+                  "video": "https://www.youtube.com/watch?v=075EYBxcBtA"
+                },
+                {
+                  "name": "Longer links",
+                  "weeks": [
+                    2
+                  ],
+                  "detail": "Step on, link the moves, step down, rest fully. Cover each climb in overlapping chunks, with quiet feet and hips close.",
+                  "byWeek": {
+                    "2": "3–4 moves per link · 2 rounds through 3 V0s."
+                  },
+                  "video": "https://www.youtube.com/watch?v=075EYBxcBtA"
+                },
+                {
+                  "name": "Overlapping halves",
+                  "weeks": [
+                    3
+                  ],
+                  "detail": "Climb the bottom half, rest, then the top half starting a move or two lower than where you stopped. If both halves go, try the whole climb.",
+                  "byWeek": {
+                    "3": "2 or 3 V0s · up to 6 quality efforts."
+                  },
+                  "video": "https://www.youtube.com/watch?v=075EYBxcBtA"
+                },
+                {
+                  "name": "V0 sends",
+                  "weeks": [
+                    4
+                  ],
+                  "detail": "Full tries from the start holds to the top, friendliest climb first.",
+                  "byWeek": {
+                    "4": "2 or 3 V0s · 1–2 tries each."
+                  },
+                  "video": "https://www.youtube.com/watch?v=075EYBxcBtA"
+                },
+                {
+                  "name": "Doom Scroll",
+                  "detail": "Rest 2 minutes between tries. Leave it for the next board day once the hips start sagging.",
+                  "byWeek": {
+                    "1": "Hold the starting positions, 5–7 s each, 2 passes.",
+                    "2": "Rehearse the hardest moves one at a time, 3–5 tries each.",
+                    "3": "Bottom half and top half, 2 tries each.",
+                    "4": "2–3 full tries, or the longest section that goes."
+                  },
+                  "video": "https://www.youtube.com/watch?v=075EYBxcBtA"
+                },
+                {
+                  "name": "First look at a V1",
+                  "weeks": [
+                    4
+                  ],
+                  "sets": "2–3 efforts",
+                  "detail": "Pick a friendly one and feel out its easier moves. Only if fingers and skin still feel good.",
+                  "video": "https://www.youtube.com/watch?v=075EYBxcBtA"
+                }
+              ]
+            },
+            {
+              "title": "Optional finisher",
+              "items": [
+                {
+                  "name": "Dead hang on the board's jugs",
+                  "sets": "2 × 10–15 s",
+                  "detail": "Shoulders down, open hand. Skip if fingers feel worked.",
+                  "video": "https://www.youtube.com/watch?v=Uk2ggvbFNOI"
+                }
+              ]
+            }
+          ]
+        },
+        "lifta": {
+          "title": "Lift A",
+          "subtitle": "Hinge + pull · back and glutes",
+          "kind": "lift",
+          "duration": "~30 min",
+          "blocks": [
+            {
+              "title": "Superset 1 · 3 rounds",
+              "items": [
+                {
+                  "name": "Barbell Romanian deadlift",
+                  "detail": "Bar slides down the thighs to the deepest flat-back range, then hips drive forward. Load creeps up only while the back stays quiet.",
+                  "byWeek": {
+                    "1": "3×6 at your last controlled weight.",
+                    "2": "3×8, same weight.",
+                    "3": "3×6, add 5–10 lb.",
+                    "4": "3×8 at week 3 weight."
+                  },
+                  "video": "https://www.youtube.com/watch?v=_U9KjljQyd0"
+                },
+                {
+                  "name": "Dead hang",
+                  "detail": "Rack bar or rings, shoulders down away from the ears, feet assisting as needed.",
+                  "byWeek": {
+                    "1": "3 × 30 s",
+                    "2": "3 × 35 s",
+                    "3": "3 × 40 s",
+                    "4": "3 × 40–45 s, or less foot assist."
+                  },
+                  "video": "https://www.youtube.com/watch?v=Uk2ggvbFNOI"
+                }
+              ]
+            },
+            {
+              "title": "Superset 2 · 3 rounds",
+              "items": [
+                {
+                  "name": "Single-arm kettlebell row",
+                  "detail": "Free hand braced, flat back, pull the bell to the hip.",
+                  "byWeek": {
+                    "1": "3×8 per arm at your last bell.",
+                    "2": "3×10 per arm.",
+                    "3": "3×8 per arm, heavier bell.",
+                    "4": "3×10 per arm at week 3 bell."
+                  },
+                  "video": "https://www.youtube.com/watch?v=j2OdaGOmHlM"
+                },
+                {
+                  "name": "Single-leg glute bridge",
+                  "detail": "Hips level, drive through the heel.",
+                  "byWeek": {
+                    "1": "3×10 per side.",
+                    "2": "3×12 per side.",
+                    "3": "3×8 per side, light bell on the hip.",
+                    "4": "3×10 per side at week 3 bell."
+                  },
+                  "video": "https://www.youtube.com/watch?v=18GVqjfHy-M"
+                }
+              ]
+            },
+            {
+              "title": "Superset 3 · 3 rounds",
+              "items": [
+                {
+                  "name": "Ring row",
+                  "video": "https://www.youtube.com/watch?v=-4ewEbYEr4w",
+                  "detail": "Body in one line, pull the rings to the ribs.",
+                  "byWeek": {
+                    "1": "3×8 at your last angle.",
+                    "2": "3×10.",
+                    "3": "3×8, feet a step further forward.",
+                    "4": "3×10 at the week 3 angle."
+                  }
+                },
+                {
+                  "name": "Dead bug",
+                  "detail": "Low back gently pressed to the floor the entire time. Slow.",
+                  "byWeek": {
+                    "1": "3×10 per side",
+                    "2": "3×12 per side",
+                    "3": "3×8 per side, 3-second lowering.",
+                    "4": "3×10 per side, 3-second lowering."
+                  },
+                  "video": "https://www.youtube.com/watch?v=bxn9FBrt4-A"
+                }
+              ]
+            }
+          ]
+        },
+        "liftb": {
+          "title": "Lift B",
+          "subtitle": "Squat + press · legs, shoulders, upper back",
+          "kind": "lift",
+          "duration": "~30 min",
+          "blocks": [
+            {
+              "title": "Superset 1 · 3 rounds",
+              "items": [
+                {
+                  "name": "Goblet squat",
+                  "detail": "Bell at the chest, elbows inside the knees at the bottom, chest tall.",
+                  "byWeek": {
+                    "1": "3×8 at your last bell.",
+                    "2": "3×10.",
+                    "3": "3×8, heavier bell.",
+                    "4": "3×10 at week 3 bell."
+                  },
+                  "video": "https://www.youtube.com/watch?v=yGswPtbSlro"
+                },
+                {
+                  "name": "Bench dips",
+                  "detail": "Shoulders down and back, elbows to about 90 degrees, hips brushing the bench. Shoulder pinch means incline push-ups instead.",
+                  "byWeek": {
+                    "1": "3×8",
+                    "2": "3×10",
+                    "3": "3×10, legs straighter.",
+                    "4": "3×12 at the week 3 position."
+                  },
+                  "video": "https://www.youtube.com/watch?v=0326dy_-CzM"
+                }
+              ]
+            },
+            {
+              "title": "Superset 2 · 3 rounds",
+              "items": [
+                {
+                  "name": "Kettlebell reverse lunge",
+                  "detail": "Step back with control, drive up through the front heel.",
+                  "byWeek": {
+                    "1": "3×8 per leg at your last bell.",
+                    "2": "3×10 per leg.",
+                    "3": "3×8 per leg, heavier bell.",
+                    "4": "3×10 per leg at week 3 bell."
+                  },
+                  "video": "https://www.youtube.com/watch?v=niq8QoGEXfE"
+                },
+                {
+                  "name": "Band face pull",
+                  "detail": "Band at eye level, elbows high and wide. The desk-job antidote, and insurance for board shoulders.",
+                  "byWeek": {
+                    "1": "3×12",
+                    "2": "3×15",
+                    "3": "3×12, thicker band or more stretch.",
+                    "4": "3×15 at the week 3 band."
+                  },
+                  "video": "https://www.youtube.com/watch?v=Wq-Td9UXRK8"
+                }
+              ]
+            },
+            {
+              "title": "Superset 3 · 3 rounds",
+              "items": [
+                {
+                  "name": "Suitcase carry",
+                  "detail": "One bell, switch sides each trip; resist the sideways lean.",
+                  "byWeek": {
+                    "1": "3 trips per side at your last bell.",
+                    "2": "3 trips per side, about 25 yards.",
+                    "3": "3 trips per side, heavier bell, 20 yards.",
+                    "4": "3 trips per side at week 3 bell, about 25 yards."
+                  },
+                  "video": "https://www.youtube.com/watch?v=SXf6ePnQMJ8"
+                },
+                {
+                  "name": "Bird dog",
+                  "detail": "Opposite arm and leg, hips level, reach long rather than high.",
+                  "byWeek": {
+                    "1": "3×8 per side",
+                    "2": "3×10 per side",
+                    "3": "3×8 per side, 3-second hold at full reach.",
+                    "4": "3×10 per side, 3-second hold."
+                  },
+                  "video": "https://www.youtube.com/watch?v=ZdAHe9_HeEw"
+                }
+              ]
+            }
+          ]
+        },
+        "liftc": {
+          "title": "Lift C",
+          "subtitle": "Hinge volume + push + core",
+          "kind": "lift",
+          "duration": "~30 min",
+          "blocks": [
+            {
+              "title": "Superset 1 · 3 rounds",
+              "items": [
+                {
+                  "name": "Kettlebell deadlift",
+                  "detail": "Bell between the feet, hips back, flat back, stand tall. Every rep crisp.",
+                  "byWeek": {
+                    "1": "3×8 at your last bell.",
+                    "2": "3×10.",
+                    "3": "3×8, heavier bell.",
+                    "4": "3×10 at week 3 bell."
+                  },
+                  "video": "https://www.youtube.com/watch?v=sDbMsk3d6F4"
+                },
+                {
+                  "name": "Incline push-up",
+                  "detail": "Hands on the rack safety bar, body in one rigid line; lower the bar setting over time.",
+                  "byWeek": {
+                    "1": "3×8 at your last height.",
+                    "2": "3×10.",
+                    "3": "3×8, hands a notch lower.",
+                    "4": "3×10 at week 3 height."
+                  },
+                  "video": "https://www.youtube.com/watch?v=Ut7FxCTPYQc"
+                }
+              ]
+            },
+            {
+              "title": "Superset 2 · 3 rounds",
+              "items": [
+                {
+                  "name": "Kettlebell swing",
+                  "detail": "Hips snap, arms relax, bell floats to chest height. If the hinge ever gets sloppy, band good mornings instead.",
+                  "byWeek": {
+                    "1": "3×12",
+                    "2": "3×15",
+                    "3": "3×12, heavier bell if every rep is sharp.",
+                    "4": "3×15 at week 3 bell."
+                  },
+                  "video": "https://www.youtube.com/watch?v=S27tbl_yP3E"
+                },
+                {
+                  "name": "Half-kneeling kettlebell press",
+                  "detail": "Glute of the down leg squeezed, press without leaning back.",
+                  "byWeek": {
+                    "1": "3×6 per arm at your last bell.",
+                    "2": "3×8 per arm.",
+                    "3": "3×6 per arm, heavier bell.",
+                    "4": "3×8 per arm at week 3 bell."
+                  },
+                  "video": "https://www.youtube.com/watch?v=8MPOwZvykCM"
+                }
+              ]
+            },
+            {
+              "title": "Superset 3 · 3 rounds · core",
+              "items": [
+                {
+                  "name": "Hollow hold",
+                  "detail": "Low back pressed to the floor, legs only as low as the back allows. It is the same tension that keeps the hips on the wall.",
+                  "byWeek": {
+                    "1": "3 × 20 s",
+                    "2": "3 × 25 s",
+                    "3": "3 × 30 s",
+                    "4": "3 × 30–35 s"
+                  },
+                  "video": "https://www.youtube.com/watch?v=3kC0YkaY6jo"
+                },
+                {
+                  "name": "Side plank",
+                  "detail": "Elbow under the shoulder, hips tall in one line.",
+                  "byWeek": {
+                    "1": "3 × 25 s per side",
+                    "2": "3 × 30 s per side",
+                    "3": "3 × 25 s per side, top leg lifted.",
+                    "4": "3 × 30 s per side, top leg lifted if it stays level."
+                  },
+                  "video": "https://www.youtube.com/watch?v=JFBx8cpLRTw"
+                }
+              ]
+            }
+          ]
+        },
+        "cooldown": {
+          "title": "Cool-down",
+          "subtitle": "Lift days · tissue warm",
+          "kind": "mobility",
+          "duration": "5 min",
+          "blocks": [
+            {
+              "title": "Pair 1 · 2 rounds",
+              "items": [
+                {
+                  "name": "Standing forward fold",
+                  "sets": "30 s",
+                  "detail": "Soft knees, hang heavy, breathe.",
+                  "video": "https://www.youtube.com/watch?v=goN4rWbQUn4"
+                },
+                {
+                  "name": "Hip flexor stretch",
+                  "sets": "30 s per side",
+                  "detail": "Half-kneeling, glute squeezed, gentle shift forward.",
+                  "video": "https://www.youtube.com/watch?v=qWMXPKLFF2A"
+                }
+              ]
+            },
+            {
+              "title": "Pair 2 · 1 round",
+              "items": [
+                {
+                  "name": "Child's pose",
+                  "sets": "45 s",
+                  "detail": "Knees wide, arms long, let the back breathe.",
+                  "video": "https://www.youtube.com/watch?v=YTw2-u-uxRs"
+                },
+                {
+                  "name": "Forearm stretch",
+                  "sets": "30 s each way",
+                  "detail": "Palm up then palm down, gentle pull on the fingers.",
+                  "video": "https://www.youtube.com/watch?v=rQlDHgTUbO0"
+                }
+              ]
+            }
+          ]
+        },
+        "roll": {
+          "title": "Stretch + foam roll (optional)",
+          "subtitle": "After any session, or on rest days",
+          "kind": "mobility",
+          "duration": "10–12 min",
+          "blocks": [
+            {
+              "title": "Foam roll · ~45 s per area",
+              "items": [
+                {
+                  "name": "Quads and hip flexors",
+                  "detail": "Slow passes, pause on tender spots, keep breathing.",
+                  "video": "https://www.youtube.com/watch?v=hUk0nmH5TsU"
+                },
+                {
+                  "name": "Glutes and hamstrings",
+                  "detail": "Sit on the roller, tip to each side; then the back of the thighs.",
+                  "video": "https://www.youtube.com/watch?v=hUk0nmH5TsU"
+                },
+                {
+                  "name": "Upper back and lats",
+                  "detail": "Roller across the shoulder blades, then along the side under the armpit. Stay off the low back and neck.",
+                  "video": "https://www.youtube.com/watch?v=hUk0nmH5TsU"
+                },
+                {
+                  "name": "Forearms",
+                  "detail": "Roll them on a kettlebell handle or with the opposite thumb."
+                }
+              ]
+            },
+            {
+              "title": "Stretch pair · 2 rounds",
+              "items": [
+                {
+                  "name": "Hamstring strap stretch",
+                  "sets": "45 s per side",
+                  "detail": "Lying on the back, band over the foot, leg toward the ceiling, knee soft.",
+                  "video": "https://www.youtube.com/watch?v=LY_VQkm2yrk"
+                },
+                {
+                  "name": "Figure-4 stretch",
+                  "sets": "45 s per side",
+                  "detail": "Ankle over the opposite knee, pull the legs in gently.",
+                  "video": "https://www.youtube.com/watch?v=vDBG5ThaCFM"
+                }
+              ]
+            }
+          ]
+        },
+        "off": {
+          "title": "Easy movement (optional)",
+          "subtitle": "Rest day",
+          "kind": "mobility",
+          "duration": "20–30 min",
+          "blocks": [
+            {
+              "title": "",
+              "items": [
+                {
+                  "name": "Walk",
+                  "detail": "20 to 30 minutes at a genuinely easy pace."
+                },
+                {
+                  "name": "Gentle stretch",
+                  "detail": "A few minutes for whatever feels tight. Nothing forced."
+                }
+              ]
+            }
+          ]
+        }
+      }
     }
   ]
 }
