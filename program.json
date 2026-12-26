@@ -1134,39 +1134,40 @@
     },
     {
       "id": "sage-2026-b3",
-      "name": "4-Week Build + Send Block",
-      "tag": "Block 3 · lifts + TB2 sends",
+      "name": "Board Strength Block",
+      "tag": "Block 3 · v2 · lifts + feet-on-mat board work",
       "start": "2026-12-28",
       "weeks": [
         {
           "n": 1,
-          "label": "Back in",
-          "focus": "Restart every lift at the last weight that felt controlled, with no jumps this week. On the board: position holds and short links on V0s, to find out where things stand after the holidays."
+          "label": "Feet down",
+          "focus": "Restart every lift at the last weight that felt controlled. On the board, both feet stay on the mat: learn how to hang in a strong position at 40° and move one hand at a time."
         },
         {
           "n": 2,
-          "label": "Build reps",
-          "focus": "Same weights, more reps. On the board: link 3 to 4 moves at a time, and rehearse Doom Scroll's hardest moves one by one."
+          "label": "Longer",
+          "focus": "Lifts keep the same weights and add reps. On the board, feet still on the mat, with longer holds and longer hand circuits."
         },
         {
           "n": 3,
-          "label": "Build load",
-          "focus": "One step heavier wherever every week 2 rep was controlled. On the board: climb V0s in overlapping halves, and Doom Scroll in sections."
+          "label": "One foot on",
+          "focus": "One step heavier on the lifts wherever every week 2 rep was controlled. On the board, one foot goes on a foothold and the other stays on the mat."
         },
         {
           "n": 4,
-          "label": "Send",
-          "focus": "Hold week 3 weights and make them look easy. On the board: full tries on V0s and Doom Scroll, then one friendly V1. Retest the baselines at the end of the week."
+          "label": "Feet on",
+          "focus": "Hold week 3 weights and make them look easy. On the board, short holds with both feet on, then the first single moves. Retest the baselines at the end of the week."
         }
       ],
-      "intro": "Block 3 keeps the plan from Block 2: the same three lifts on Monday, Wednesday and Friday, and two short Tension Board days on Tuesday and Saturday. The exercises stay familiar so the progress shows up in the weights, reps and moves. Week 1 is a real restart after the holidays, week 2 adds reps, week 3 adds weight, and week 4 holds that weight while the board turns to sending. The target is still Doom Scroll and the friendlier V0s, with a first proper look at a V1.",
+      "intro": "Block 3 keeps the three lifts on Monday, Wednesday and Friday and two short Tension Board days on Tuesday and Saturday. The board starts at 40°, which is steep for anyone new to it, so this block builds the strength first. Feet start on the mat, taking as much weight as needed, while the arms, shoulders and trunk learn to hold real positions on the real holds. Over four weeks one foot goes on, then both. The target is to hold still positions with both feet on and make single moves. Linking V0s and climbing Doom Scroll come after that.",
       "rules": [
         "Every lift set ends with 2 to 3 reps in the tank. Alternate the pair in each superset, 45 to 60 seconds between efforts, three rounds.",
         "Write the bell or bar weight in the session's Notes box. That is how week 3 knows what \"heavier\" means, and how the next block gets set.",
         "Short week? Do the lifts in order, A, B, then C, and add a board day if there is room. Two good days count as a good week. Missed days are not made up by stacking hard days.",
         "If a week gets missed entirely, repeat the last week completed instead of jumping ahead.",
         "Go up one bell size, or 5 to 10 lb on the bar, only after every rep last week was controlled.",
-        "Board days are skill practice at the board's gentlest angle. Rest 1 to 2 minutes on the mat between efforts, and stop when the hips start sagging off the wall.",
+        "Board days build strength without a fight. Rest 60 to 90 seconds between efforts, 2 minutes when both feet are on, and stop when the shoulders creep up or the hips drop.",
+        "The feet are the difficulty dial. Standing further back from the base of the board is easier; walking the feet in toward the base puts more weight on the arms. Move to the next week's version only when every hold this week was still and controlled; repeating a week is fine.",
         "Open-hand grips, no hard crimping. Sharp finger or inner-elbow pain ends the board day.",
         "Sharp pain, especially in the low back, ends that movement for the day. Soreness that changes how you walk means the next session runs lighter."
       ],
@@ -1178,8 +1179,8 @@
         "Thursday and Sunday are real rest days. Walks, yes; extra board laps, no."
       ],
       "tests": [
-        "Doom Scroll: how far along it you can get (positions held, moves linked, or sections climbed)",
-        "V0s: how many you can climb in full",
+        "Feet-on-mat hold: longest still hold on two big holds, in seconds (mark where the feet are)",
+        "Both feet on: longest still hold, in seconds. Week 1: one gentle try, and zero is a fine starting number",
         "Dead hang: longest single hang, in seconds",
         "Goblet squat: bell weight that feels controlled for 8 reps",
         "Side plank: seconds per side"
@@ -1222,7 +1223,7 @@
           ]
         },
         "tb2": {
-          "label": "TB2 Links + Sends",
+          "label": "TB2 Strength",
           "kind": "climb",
           "sessions": [
             "tb2"
@@ -1292,8 +1293,8 @@
           ]
         },
         "tb2": {
-          "title": "TB2 links + sends",
-          "subtitle": "Skill day · gentlest angle · stop while fresh",
+          "title": "TB2 strength",
+          "subtitle": "40° · feet on the mat first · stop while fresh",
           "kind": "climb",
           "duration": "25–30 min",
           "blocks": [
@@ -1312,10 +1313,9 @@
                   "video": "https://www.youtube.com/watch?v=JmScEQxVazM"
                 },
                 {
-                  "name": "Pull-ons",
+                  "name": "Mat lean-ins",
                   "sets": "×5",
-                  "detail": "Grab two big holds low on the board, feet on, pull the hips to the wall and off again. Priming, not holding.",
-                  "video": "https://www.youtube.com/watch?v=075EYBxcBtA"
+                  "detail": "Feet on the mat, two big holds at about head height. Lean back onto straight arms, pull the shoulder blades down, then draw the chest toward the board and ease back out."
                 }
               ]
             },
@@ -1323,68 +1323,45 @@
               "title": "Main work",
               "items": [
                 {
-                  "name": "Position holds + short links",
-                  "weeks": [
-                    1
-                  ],
-                  "detail": "On V0s: pull on, bring the hips to the wall, find stillness, step down. Then link 2 to 3 moves the same way. If every link already feels easy, use week 2's plan.",
+                  "name": "Position holds",
+                  "detail": "Two big holds, elbows slightly bent, shoulders down, hips lifted toward the board. Hold still and keep breathing. Use a new pair of holds each set. The video covers overhang body position in general; keep the feet where this week says.",
+                  "video": "https://www.youtube.com/watch?v=q35vo66jOME",
                   "byWeek": {
-                    "1": "5–7 s per position, 1 pass through 3 V0s · then 2 links of 2–3 moves on each."
-                  },
-                  "video": "https://www.youtube.com/watch?v=075EYBxcBtA"
+                    "1": "5 × 10 s, both feet on the mat.",
+                    "2": "5 × 15 s, both feet on the mat, a small step closer to the base.",
+                    "3": "3 × 8–10 s per side, one foot on a foothold, the other on the mat.",
+                    "4": "6 × 3–5 s, both feet on. Step down before you slip. If it isn't there yet, repeat week 3."
+                  }
                 },
                 {
-                  "name": "Longer links",
-                  "weeks": [
-                    2
-                  ],
-                  "detail": "Step on, link the moves, step down, rest fully. Cover each climb in overlapping chunks, with quiet feet and hips close.",
+                  "name": "Hand circuit",
+                  "detail": "Pick 4 to 6 big holds within reach and move one hand at a time around them. Pause for a breath on each hold, and keep the hips still while the hand moves.",
                   "byWeek": {
-                    "2": "3–4 moves per link · 2 rounds through 3 V0s."
-                  },
-                  "video": "https://www.youtube.com/watch?v=075EYBxcBtA"
+                    "1": "3 rounds × 4 hand moves, feet on the mat.",
+                    "2": "3 rounds × 8 hand moves, feet on the mat.",
+                    "3": "3 rounds × 6 hand moves, one foot on. Switch feet each round.",
+                    "4": "3 rounds × 8 hand moves, one foot on. Switch feet each round."
+                  }
                 },
                 {
-                  "name": "Overlapping halves",
-                  "weeks": [
-                    3
-                  ],
-                  "detail": "Climb the bottom half, rest, then the top half starting a move or two lower than where you stopped. If both halves go, try the whole climb.",
+                  "name": "Foot press + lift-off",
+                  "detail": "Hands on big holds, one foot on a low foothold. Press hard through that toe and squeeze the glute so the hips rise. The other foot gets light first, then leaves the mat.",
                   "byWeek": {
-                    "3": "2 or 3 V0s · up to 6 quality efforts."
-                  },
-                  "video": "https://www.youtube.com/watch?v=075EYBxcBtA"
+                    "1": "2 × 4 per side, 3 s press. The other foot stays on the mat.",
+                    "2": "3 × 4 per side, lighten the mat foot until only the toe touches.",
+                    "3": "3 × 3 per side, lift the mat foot for 1–2 s.",
+                    "4": "3 × 3 per side, lift the mat foot for 3 s and place it on a foothold."
+                  }
                 },
                 {
-                  "name": "V0 sends",
-                  "weeks": [
-                    4
-                  ],
-                  "detail": "Full tries from the start holds to the top, friendliest climb first.",
+                  "name": "Doom Scroll practice",
+                  "detail": "The same skills on the climb's own holds, so the strength is built for the real thing. Only use the holds you can reach.",
                   "byWeek": {
-                    "4": "2 or 3 V0s · 1–2 tries each."
-                  },
-                  "video": "https://www.youtube.com/watch?v=075EYBxcBtA"
-                },
-                {
-                  "name": "Doom Scroll",
-                  "detail": "Rest 2 minutes between tries. Leave it for the next board day once the hips start sagging.",
-                  "byWeek": {
-                    "1": "Hold the starting positions, 5–7 s each, 2 passes.",
-                    "2": "Rehearse the hardest moves one at a time, 3–5 tries each.",
-                    "3": "Bottom half and top half, 2 tries each.",
-                    "4": "2–3 full tries, or the longest section that goes."
-                  },
-                  "video": "https://www.youtube.com/watch?v=075EYBxcBtA"
-                },
-                {
-                  "name": "First look at a V1",
-                  "weeks": [
-                    4
-                  ],
-                  "sets": "2–3 efforts",
-                  "detail": "Pick a friendly one and feel out its easier moves. Only if fingers and skin still feel good.",
-                  "video": "https://www.youtube.com/watch?v=075EYBxcBtA"
+                    "1": "Feet on the mat, hands on the start holds: 3 × 10 s.",
+                    "2": "Feet on the mat, start holds, then reach for the next hold and return: 3 × 3 reaches.",
+                    "3": "One foot on: 3 × 8 s on the start holds, then one hand move.",
+                    "4": "Both feet on the start: 3 × 3–5 s. If that is steady, try the first move, up to 4 tries."
+                  }
                 }
               ]
             },
@@ -1394,7 +1371,7 @@
                 {
                   "name": "Dead hang on the board's jugs",
                   "sets": "2 × 10–15 s",
-                  "detail": "Shoulders down, open hand. Skip if fingers feel worked.",
+                  "detail": "Shoulders down, open hand, toes on the mat for as much help as needed. Skip if the fingers feel worked.",
                   "video": "https://www.youtube.com/watch?v=Uk2ggvbFNOI"
                 }
               ]
@@ -1423,7 +1400,7 @@
                 },
                 {
                   "name": "Dead hang",
-                  "detail": "Rack bar or rings, shoulders down away from the ears, feet assisting as needed.",
+                  "detail": "Rack bar or rings, feet assisting as needed. Pull the shoulders down away from the ears and keep them there: that is the shoulder position the board needs.",
                   "byWeek": {
                     "1": "3 × 30 s",
                     "2": "3 × 35 s",
@@ -1465,14 +1442,14 @@
               "title": "Superset 3 · 3 rounds",
               "items": [
                 {
-                  "name": "Ring row",
-                  "video": "https://www.youtube.com/watch?v=-4ewEbYEr4w",
-                  "detail": "Body in one line, pull the rings to the ribs.",
+                  "name": "Ring row with top hold",
+                  "video": "https://www.youtube.com/watch?v=hYc2HpQ3Sho",
+                  "detail": "Body in one line, pull the rings to the ribs, and hold still at the top of every rep. This is the same pull that keeps the chest close to the board.",
                   "byWeek": {
-                    "1": "3×8 at your last angle.",
-                    "2": "3×10.",
-                    "3": "3×8, feet a step further forward.",
-                    "4": "3×10 at the week 3 angle."
+                    "1": "3×6, 2 s hold at the top, at your last angle.",
+                    "2": "3×8, 2 s hold.",
+                    "3": "3×6, 3 s hold, feet a step further forward.",
+                    "4": "3×8, 3 s hold at the week 3 angle."
                   }
                 },
                 {
