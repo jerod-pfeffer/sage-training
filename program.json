@@ -1162,7 +1162,7 @@
       "intro": "Block 3 keeps the three lifts on Monday, Wednesday and Friday and two short Tension Board days on Tuesday and Saturday. The board starts at 40°, which is steep for anyone new to it, so this block builds the strength first. Feet start on the mat, taking as much weight as needed, while the arms, shoulders and trunk learn to hold real positions on the real holds. Over four weeks one foot goes on, then both. The target is to hold still positions with both feet on and make single moves. Linking V0s and climbing Doom Scroll come after that.",
       "rules": [
         "Every lift set ends with 2 to 3 reps in the tank. Alternate the pair in each superset, 45 to 60 seconds between efforts, three rounds.",
-        "Write the bell or bar weight in the session's Notes box. That is how week 3 knows what \"heavier\" means, and how the next block gets set.",
+        "Fill in the Weight box on each lift. The app shows it next time, which is how week 3 knows what \"heavier\" means and how the next block gets set.",
         "Short week? Do the lifts in order, A, B, then C, and add a board day if there is room. Two good days count as a good week. Missed days are not made up by stacking hard days.",
         "If a week gets missed entirely, repeat the last week completed instead of jumping ahead.",
         "Go up one bell size, or 5 to 10 lb on the bar, only after every rep last week was controlled.",
@@ -1396,7 +1396,8 @@
                     "3": "3×6, add 5–10 lb.",
                     "4": "3×8 at week 3 weight."
                   },
-                  "video": "https://www.youtube.com/watch?v=_U9KjljQyd0"
+                  "video": "https://www.youtube.com/watch?v=_U9KjljQyd0",
+                  "load": true
                 },
                 {
                   "name": "Dead hang",
@@ -1423,7 +1424,8 @@
                     "3": "3×8 per arm, heavier bell.",
                     "4": "3×10 per arm at week 3 bell."
                   },
-                  "video": "https://www.youtube.com/watch?v=j2OdaGOmHlM"
+                  "video": "https://www.youtube.com/watch?v=j2OdaGOmHlM",
+                  "load": true
                 },
                 {
                   "name": "Single-leg glute bridge",
@@ -1434,7 +1436,11 @@
                     "3": "3×8 per side, light bell on the hip.",
                     "4": "3×10 per side at week 3 bell."
                   },
-                  "video": "https://www.youtube.com/watch?v=18GVqjfHy-M"
+                  "video": "https://www.youtube.com/watch?v=18GVqjfHy-M",
+                  "load": [
+                    3,
+                    4
+                  ]
                 }
               ]
             },
@@ -1485,7 +1491,8 @@
                     "3": "3×8, heavier bell.",
                     "4": "3×10 at week 3 bell."
                   },
-                  "video": "https://www.youtube.com/watch?v=yGswPtbSlro"
+                  "video": "https://www.youtube.com/watch?v=yGswPtbSlro",
+                  "load": true
                 },
                 {
                   "name": "Bench dips",
@@ -1512,7 +1519,8 @@
                     "3": "3×8 per leg, heavier bell.",
                     "4": "3×10 per leg at week 3 bell."
                   },
-                  "video": "https://www.youtube.com/watch?v=niq8QoGEXfE"
+                  "video": "https://www.youtube.com/watch?v=niq8QoGEXfE",
+                  "load": true
                 },
                 {
                   "name": "Band face pull",
@@ -1539,7 +1547,8 @@
                     "3": "3 trips per side, heavier bell, 20 yards.",
                     "4": "3 trips per side at week 3 bell, about 25 yards."
                   },
-                  "video": "https://www.youtube.com/watch?v=SXf6ePnQMJ8"
+                  "video": "https://www.youtube.com/watch?v=SXf6ePnQMJ8",
+                  "load": true
                 },
                 {
                   "name": "Bird dog",
@@ -1574,7 +1583,8 @@
                     "3": "3×8, heavier bell.",
                     "4": "3×10 at week 3 bell."
                   },
-                  "video": "https://www.youtube.com/watch?v=sDbMsk3d6F4"
+                  "video": "https://www.youtube.com/watch?v=sDbMsk3d6F4",
+                  "load": true
                 },
                 {
                   "name": "Incline push-up",
@@ -1601,7 +1611,8 @@
                     "3": "3×12, heavier bell if every rep is sharp.",
                     "4": "3×15 at week 3 bell."
                   },
-                  "video": "https://www.youtube.com/watch?v=S27tbl_yP3E"
+                  "video": "https://www.youtube.com/watch?v=S27tbl_yP3E",
+                  "load": true
                 },
                 {
                   "name": "Half-kneeling kettlebell press",
@@ -1612,7 +1623,8 @@
                     "3": "3×6 per arm, heavier bell.",
                     "4": "3×8 per arm at week 3 bell."
                   },
-                  "video": "https://www.youtube.com/watch?v=8MPOwZvykCM"
+                  "video": "https://www.youtube.com/watch?v=8MPOwZvykCM",
+                  "load": true
                 }
               ]
             },

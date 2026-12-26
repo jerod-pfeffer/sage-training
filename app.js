@@ -25,7 +25,9 @@ function normalizeState(raw){
     weekOrders: (s.weekOrders && typeof s.weekOrders === 'object') ? s.weekOrders : {},
     done: (s.done && typeof s.done === 'object') ? s.done : {},
     exDone: (s.exDone && typeof s.exDone === 'object') ? s.exDone : {},
-    notes: (s.notes && typeof s.notes === 'object') ? s.notes : {} };
+    notes: (s.notes && typeof s.notes === 'object') ? s.notes : {},
+    loads: (s.loads && typeof s.loads === 'object') ? s.loads : {},
+    skipped: (s.skipped && typeof s.skipped === 'object') ? s.skipped : {} };
 }
 function blockWeeks(b){ return Array.isArray(b.weeks) && b.weeks.length ? b.weeks.length : 4; }
 /* Which block covers the week starting on wsStr (a Monday), and which week of it is that. */
@@ -51,12 +53,36 @@ function orderFor(state, wsStr){
 function swapSlots(order, i, j){ const o = order.slice(); const t = o[i]; o[i] = o[j]; o[j] = t; return o; }
 function isDefaultOrder(order){ return order.join() === '0,1,2,3,4,5,6'; }
 function keyFor(wsStr, slot, sid){ return wsStr + '|' + slot + '|' + sid; }
+/* Whole-day record: state.skipped[ws|slot] = reason ('travel', 'sick', ...). A day is done when every session is. */
+function dayKey(wsStr, slot){ return wsStr + '|' + slot; }
+function dayStatus(state, wsStr, slot, sids){
+  if (state.skipped && state.skipped[dayKey(wsStr, slot)]) return 'skipped';
+  if (!sids.length) return 'none';
+  const n = sids.filter(sid => state.done[keyFor(wsStr, slot, sid)]).length;
+  return n === sids.length ? 'done' : (n ? 'partial' : 'open');
+}
 /* Resolve one exercise line for the given week of the block. */
 function resolveItem(item, weekIdx){
   if (Array.isArray(item.weeks) && !item.weeks.includes(weekIdx)) return null;
   const thisWeek = (item.byWeek && item.byWeek[String(weekIdx)]) || null;
-  return { name:item.name || '', sets:item.sets || '', effort:item.effort || '', detail:item.detail || '', video:item.video || '', thisWeek, hasByWeek: !!item.byWeek };
+  return { name:item.name || '', sets:item.sets || '', effort:item.effort || '', detail:item.detail || '', video:item.video || '', thisWeek, hasByWeek: !!item.byWeek, load: item.load === true || (Array.isArray(item.load) && item.load.includes(weekIdx)) };
 }
+/* Per-exercise load log: state.loads[sid|name] = [{d:'YYYY-MM-DD', v:'35 lb'}, ...], oldest first. */
+function loadKey(sid, name){ return sid + '|' + String(name || '').trim(); }
+function loadEntries(state, key){ const a = state.loads && state.loads[key]; return Array.isArray(a) ? a : []; }
+function loadOn(state, key, ds){ return (loadEntries(state, key).find(e => e && e.d === ds) || {}).v || ''; }
+function loadsBefore(state, key, ds){ return loadEntries(state, key).filter(e => e && e.d < ds).sort((x, y) => x.d < y.d ? 1 : x.d > y.d ? -1 : 0); }
+function setLoad(state, key, ds, value){
+  const v = String(value || '').trim();
+  let a = loadEntries(state, key).filter(e => e && e.d !== ds);
+  if (v) a.push({ d: ds, v });
+  a.sort((x, y) => x.d < y.d ? -1 : x.d > y.d ? 1 : 0);
+  if (a.length > 16) a = a.slice(a.length - 16);
+  if (!state.loads) state.loads = {};
+  if (a.length) state.loads[key] = a; else delete state.loads[key];
+}
+/* Weight boxes appear on exercises flagged "load" in the program: true for every week, or a list of weeks. */
+function sessionLogsLoads(s, weekIdx){ return !!s && (s.blocks || []).some(b => (b.items || []).some(it => { const r = resolveItem(it, weekIdx); return !!r && r.load; })); }
 function validateBlock(b){
   const errs = [];
   if (!b || typeof b !== 'object') return ['Not a JSON object.'];
@@ -192,6 +218,20 @@ function isDone(slot, sid){ return !!S.state.done[keyFor(wsStr(), slot, sid)]; }
 /* Per-exercise check-offs. ik identifies the exercise by its position in the session: "<blockIdx>:<itemIdx>". */
 function exKey(slot, sid, ik){ return keyFor(wsStr(), slot, sid) + '|' + ik; }
 function isExDone(slot, sid, ik){ return !!S.state.exDone[exKey(slot, sid, ik)]; }
+function skipReason(slot){ return S.state.skipped[dayKey(wsStr(), slot)] || ''; }
+/* Tally of training days in the shown week: done / skipped / still open. Rest days don't count. */
+function weekTally(cur){
+  const order = orderFor(S.state, wsStr());
+  const t = { done:0, skipped:0, open:0, total:0 };
+  for (let i = 0; i < 7; i++){
+    const day = dayAt(cur, order, i);
+    if (!day.sessions.length || day.dt.kind === 'rest') continue;
+    t.total++;
+    const st = dayStatus(S.state, wsStr(), day.slot, day.sessions.map(x => x.sid));
+    if (st === 'done') t.done++; else if (st === 'skipped') t.skipped++; else t.open++;
+  }
+  return t;
+}
 function noteFor(slot, sid){ return S.state.notes[keyFor(wsStr(), slot, sid)] || ''; }
 
 /* ── Mutations ── */
@@ -203,20 +243,41 @@ function moveDay(i, j){
 }
 function resetWeek(){ persist(st => { delete st.weekOrders[wsStr()]; }, 'reset week ' + wsStr()); }
 function toggleDone(slot, sid, title){
-  const k = keyFor(wsStr(), slot, sid);
+  const k = keyFor(wsStr(), slot, sid), dk = dayKey(wsStr(), slot);
   const now = !S.state.done[k];
-  persist(st => { if (now) st.done[k] = true; else delete st.done[k]; }, (now ? 'done: ' : 'undo: ') + title);
+  persist(st => { if (now){ st.done[k] = true; delete st.skipped[dk]; } else delete st.done[k]; }, (now ? 'done: ' : 'undo: ') + title);
 }
 function toggleExDone(slot, sid, ik, name){
   const k = exKey(slot, sid, ik);
   const now = !S.state.exDone[k];
   persist(st => { if (now) st.exDone[k] = true; else delete st.exDone[k]; }, (now ? 'did: ' : 'undo: ') + name);
 }
-function saveNote(slot, sid, text, title){
+/* Whole day in one tap: every session done (clears a skip), or all undone. */
+function setDayDone(slot, sids, on, label){
+  const dk = dayKey(wsStr(), slot);
+  persist(st => {
+    for (const sid of sids){ const k = keyFor(wsStr(), slot, sid); if (on) st.done[k] = true; else delete st.done[k]; }
+    if (on) delete st.skipped[dk];
+  }, (on ? 'day done: ' : 'day undo: ') + label);
+}
+function skipDay(slot, sids, reason, label){
+  const dk = dayKey(wsStr(), slot);
+  persist(st => {
+    st.skipped[dk] = reason || 'skipped';
+    for (const sid of sids) delete st.done[keyFor(wsStr(), slot, sid)];
+  }, 'skip (' + (reason || 'skipped') + '): ' + label);
+}
+function unskipDay(slot, label){ const dk = dayKey(wsStr(), slot); persist(st => { delete st.skipped[dk]; }, 'unskip: ' + label); }
+/* One save for the whole session sheet: note + every weight box (+ optionally flip done). */
+function saveSessionLog(slot, sid, ds, title, note, loads, flipDone){
   const k = keyFor(wsStr(), slot, sid);
-  const t = (text || '').trim();
-  persist(st => { if (t) st.notes[k] = t; else delete st.notes[k]; }, 'note: ' + title);
-  toast(t ? 'Note saved' : 'Note cleared');
+  const t = (note || '').trim();
+  const willDone = flipDone ? !S.state.done[k] : null;
+  persist(st => {
+    if (t) st.notes[k] = t; else delete st.notes[k];
+    for (const key of Object.keys(loads || {})) setLoad(st, key, ds, loads[key]);
+    if (willDone !== null){ if (willDone){ st.done[k] = true; delete st.skipped[dayKey(wsStr(), slot)]; } else delete st.done[k]; }
+  }, (willDone === null ? 'log: ' : (willDone ? 'done: ' : 'undo: ')) + title);
 }
 function pruneState(st){
   const keep = fmtDate(addDays(startOfWeek(new Date()), -7 * 26));
@@ -224,30 +285,46 @@ function pruneState(st){
   for (const k of Object.keys(st.done)) if (k.slice(0,10) < keep) delete st.done[k];
   for (const k of Object.keys(st.exDone)) if (k.slice(0,10) < keep) delete st.exDone[k];
   for (const k of Object.keys(st.notes)) if (k.slice(0,10) < keep) delete st.notes[k];
+  if (!st.skipped) st.skipped = {};
+  for (const k of Object.keys(st.skipped)) if (k.slice(0,10) < keep) delete st.skipped[k];
+  if (!st.loads) st.loads = {};
+  for (const k of Object.keys(st.loads)){ const a = st.loads[k]; if (!Array.isArray(a) || !a.length) delete st.loads[k]; else if (a.length > 16) st.loads[k] = a.slice(-16); }
 }
+/* Saves are queued and coalesced: several taps in a row become one or two commits instead of dropped saves. */
+let saveQueue = [];
 async function persist(mutator, summary){
   mutator(S.state);
   cacheSet();
   render();
   if (!S.repoCfg){ S.local = true; renderStatus(); return; }
   if (!S.token){ S.local = true; renderStatus(); toast('Read-only \u2014 add your token in settings to save'); return; }
-  if (saving){ S.local = true; renderStatus(); toast('Still saving the previous change\u2026'); return; }
+  saveQueue.push({ mutator, summary });
+  if (saving){ S.local = true; renderStatus(); return; }
+  await drainSaves();
+}
+async function drainSaves(){
   saving = true;
-  pruneState(S.state);
-  const msg = 'Plan: ' + summary;
   try {
-    S.stateSha = await gh.save(filePath(STATE_FILE), S.state, S.stateSha, msg);
-    S.lastSync = new Date(); S.loadError = null; S.local = false; renderStatus();
-  } catch(e){
-    if (e.status === 409 || e.status === 422){
+    while (saveQueue.length){
+      const batch = saveQueue.splice(0, saveQueue.length);
+      const msg = ('Plan: ' + batch.map(b => b.summary).join('; ')).slice(0, 180);
+      pruneState(S.state);
       try {
-        const fresh = await gh.load(filePath(STATE_FILE));
-        S.state = normalizeState(fresh.data);
-        mutator(S.state);
-        S.stateSha = await gh.save(filePath(STATE_FILE), S.state, fresh.sha, msg);
-        S.lastSync = new Date(); S.loadError = null; S.local = false; cacheSet(); render();
-      } catch(e2){ failSave(e2); }
-    } else failSave(e);
+        S.stateSha = await gh.save(filePath(STATE_FILE), S.state, S.stateSha, msg);
+        S.lastSync = new Date(); S.loadError = null; S.local = saveQueue.length > 0; renderStatus();
+      } catch(e){
+        if (e.status === 409 || e.status === 422){
+          try {
+            const fresh = await gh.load(filePath(STATE_FILE));
+            S.state = normalizeState(fresh.data);
+            for (const b of batch.concat(saveQueue)) b.mutator(S.state);
+            pruneState(S.state);
+            S.stateSha = await gh.save(filePath(STATE_FILE), S.state, fresh.sha, msg);
+            S.lastSync = new Date(); S.loadError = null; S.local = saveQueue.length > 0; cacheSet(); render();
+          } catch(e2){ failSave(e2); saveQueue = []; break; }
+        } else { failSave(e); saveQueue = []; break; }
+      }
+    }
   } finally { saving = false; }
 }
 function failSave(e){
